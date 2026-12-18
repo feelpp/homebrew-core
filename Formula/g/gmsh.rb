@@ -4,6 +4,7 @@ class Gmsh < Formula
   url "https://gmsh.info/src/gmsh-5.0.0-source.tgz"
   sha256 "53c52947240ef56edd82ca568f82345a0b4b7814e6090bb473233dab32b56851"
   license "GPL-2.0-or-later"
+  compatibility_version 1
   head "https://gitlab.onelab.info/gmsh/gmsh.git", branch: "master"
 
   livecheck do
